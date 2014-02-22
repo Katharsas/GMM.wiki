@@ -36,7 +36,7 @@ Make sure Eclipse has access to the internet. To test that, you can access the E
 </p>
 <p>
 <b>Rightclick</b> on the eclipse project and hit <b>Run As -> Maven Build...</b><br>
-Type <b>tomcat7:run</b> and select the Skip Tests option. Hit <b>Apply</b> and <b>Run</b>. You should now see the console logging output from the embedded tomcat server starting up and initializing the project servlet.
+Type <b>tomcat7:run</b>, hit <b>Apply</b> and <b>Run</b>. You should now see the console logging output from the embedded tomcat server starting up and initializing the project servlet.
 <p>
 <p>
 Open your browser and type <b>localhost:8080/GMM</b> in the browsers adress bar.
