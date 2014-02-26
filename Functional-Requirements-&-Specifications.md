@@ -30,6 +30,7 @@ Additional functionality for model and texture tasks:
 Additional information for texture tasks:
 - original texture preview
 - new texture preview (if exists)
+- model tasks which use this texture
 
 Additional information for 3D model tasks:
 - texture tasks with textures which are used by this model
@@ -84,6 +85,9 @@ The directory for new assets and old assets will not be saved or backuped by the
 - multiple assigned team members
 - general file upload/download
 - quick links with target preview in comments/details (e.g. task)
+
+### model / texture tasks
+- automatically parse 3d models for used textures
 
 ### Usability
 - in-site tutorial
