@@ -18,7 +18,7 @@ Functionality for general tasks:
 - change of a task should notify the assigned team member, if he does not change the task himself
 - (only) used tags should be offered to the editing user when he wants to add a tag
 - It should be possible to use one title for multiple tasks, but the user should be warned when he tries
-- any comments on any task should notify all team members
+- add comment to any task and remove own comments.
 
 Additional functionality for model and texture tasks:
 - original file download (original file format)
@@ -40,6 +40,16 @@ Additional functionality for 3D model tasks:
 - link model task to texture tasks
 - notify assigned users on texture status changes
 - specific completion stati which make sense for 3d models (this also means specific filters)
+
+### Notifications
+- If task status changes to DONE, all users get notified (public notification)
+- Notify all users about any comments on any task (public notification)
+- Admins can acticate a big permanent custom message for all users for special technical announcements (e.g. downtimes for new application version rollouts)
+- Notify users if there was a change at the tasks they are assigned to
+- Users get hint if they have "unread" notifications, and can mark single/all as unread
+- Users can switch off public notifications
+
+### Automatic asset import
 
 ## Low Priority
 ### Task/Asset Management
