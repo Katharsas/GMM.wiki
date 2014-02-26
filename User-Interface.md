@@ -23,3 +23,9 @@ Possible solutions for public filter:
  - Good visibility and intuition (+)
  - Not moving with the user (-)
 - Screen-fixed footer/ side bar
+
+### Menu/general surrounding:
+At the moment, the page looks like a block centered on the site. A lot of unused space beyond the block, looks kind of confusing with the tabs sticking out and the black inner area with random stuff in it.
+
+Better apprach:
+Classical border/spaceless menu right on the top of the page. Margins left an right only INSIDE the working area, not outside of it.
