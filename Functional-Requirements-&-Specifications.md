@@ -10,7 +10,7 @@ Information per general task:
 - priority of the task
 - completion status
 - multiple tags/labels per task
-- show tasks that wait for this task and tasks this task waits for to complete
+- show the tasks that wait for this task and show the tasks this task waits for
 
 Functionality for general tasks:
 - link two tasks together ("waiting for" relationship)
@@ -44,23 +44,23 @@ Additional functionality for 3D model tasks:
 ### Notifications
 - If task status changes to DONE, all users get notified (public notification)
 - Notify all users about any comments on any task (public notification)
-- Admins can acticate a big permanent custom message for all users for special technical announcements (e.g. downtimes for new application version rollouts)
-- Notify users if there was a change at the tasks they are assigned to
-- Users get hint if they have "unread" notifications, and can mark single/all as unread
+- Admins can activate a big permanent custom message for all users for special technical announcements (e.g. downtimes for new application version rollouts)
+- Notify users if there was a change to a tasks they are assigned to
+- Users get a hint if they have "unread" notifications, and can mark single/all unread notifications as "read"
 - Users can switch off public notifications
 
 ### Automatic asset import
-Model und texture tasks MUST be created via asset import. All original asset must be lie in a specific file directory on a server (directory is specified in application settings file). This directory can only be modified by hand (ftp). 
-The application will copy the asset directory structure (for new assets) to another place, but not the original assets themselves. It will not sync changes, so original assets which are moved may break things.
+Model und texture tasks MUST be created via asset import. All original asset must lie in a specific file directory (which is specified in the applications settings file). This directory can only be modified by hand (ftp). 
+The application will copy the asset directory structure to another place (for new assets), but not the original assets themselves. It will not sync changes, so original assets which are moved may break things.
 The admin has the following options:
-- Delete the new assets and create a new directory structure copy.
-- Delete all general OR model OR texture tasks (for fresh setup, with warning!). This will not delete any directories, only the tasks and their links to the original asset files and the new asset directory.
-- Import textures or models from a directory. He then can choose a subdirectory of the original asset directory. The application creates the tasks and links them to the original asset as well as to the copied directory, where it will place new assets and task data like new files uploaded into the task. It will also save the original assets file name in its task data.
-- If there already exists data in the new asset directory, this data will be available in the created task immdediatly.
-- Sync tasks with missing assets. The application, which has the original asset file name in every task, will check all asset paths and if a path does not exist, search for the asset file name (or the new asset directory, which has the same name) in the appropriate superdirectory.
+- Delete the new assets and create a new directory structure copy fro new assets.
+- Delete all general OR model OR texture tasks (for fresh setup, with warning!). This will not delete any directories, only the tasks and their links to the original asset files and the new assets directories.
+- Import textures or models from a directory. He can choose a subdirectory of the original asset super directory. The application creates the tasks and links them to the original assets as well as to the copied directories, where it will place new assets and task data (like new files uploaded into the task). It will also save the original assets file name in its task data.
+- If there already exists data in the new asset directory, this data will be available in the created task immediatly.
+- Sync tasks with missing assets. The application, which has the original asset file name in every task, will check all asset paths and if a path does not exist, search for the asset file name (and/or the new asset directory, which has the same name) in the appropriate superdirectory.
 
 ### Persistence
-The application will persist the following data as XML files once in a while. The autosave frequency can be set in the applications settings file. An admin can also save manually or create a backup, which will not be overriden on a new save operation.
+The application will persist the following data as human readable XML once in a while. The autosave frequency can be set in the applications settings file. An admin can also save manually or create a backup, which will not be overriden on a new save operation.
 The directory for new assets and old assets will not be saved or backuped by the application, this needs to be done by hand, if necessary.
 - all task data for all tasks (no assets/files included, only links the them)
 - user profiles and settings for each individual user (filter settings, notifications, etc.)
