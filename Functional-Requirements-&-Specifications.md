@@ -1,7 +1,6 @@
 Definitions:
 
-**original asset** = An original 3D model or texture from the game in usable format (ASC, 3DS, TGA).
-
+**original asset** = An original 3D model or texture from the game in usable format (ASC, 3DS, TGA).  
 **new asset** = a file containing the overhauled asset in WIP file formart (BLEND, PSD, etc.).
  
 ### Task/Asset Management
