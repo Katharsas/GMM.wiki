@@ -65,3 +65,5 @@ The application will persist the following data as XML files once in a while. Th
 ## Low Priority
 ### Task/Asset Management
 - multiple assigned team members
+- general file upload/download
+- quick links with target preview in comments/details (e.g. task)
