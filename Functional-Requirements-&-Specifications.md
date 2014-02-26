@@ -36,11 +36,13 @@ Additional information for 3D model tasks:
 - texture tasks with textures which are used by this model
 - original model preview (if possible)
 - new model preview (if exists and if possible)
+- screenshots
 
 Additional functionality for 3D model tasks:
 - link model task to texture tasks
 - notify assigned users on texture status changes
 - specific completion stati which make sense for 3d models (this also means specific filters)
+- screenshot upload/download/removal
 
 ### Notifications
 - If task status changes to DONE, all users get notified (public notification)
