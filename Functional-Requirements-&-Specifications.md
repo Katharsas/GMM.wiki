@@ -50,6 +50,17 @@ Additional functionality for 3D model tasks:
 - Users can switch off public notifications
 
 ### Automatic asset import
+Model und texture tasks MUST be created via asset import. All original asset must be lie in a specific file directory on a server (directory is specified in application settings file). This directory can only be modified by hand (ftp). 
+The application will copy the asset directory structure (for new assets) to another place, but not the original assets themselves. It will not sync changes, so original assets which are moved may break things.
+The admin has the following options:
+- Delete the new assets and create a new directory structure copy.
+- Delete all general OR model OR texture tasks (for fresh setup, with warning!). This will not delete any directories, only the tasks and their links to the original asset files and the new asset directory.
+- Import textures or models from a directory. He then can choose a subdirectory of the original asset directory. The application creates the tasks and links them to the original asset as well as to the copied directory, where it will place new assets and task data like new files uploaded into the task. It will also save the original assets file name in its task data.
+- If there already exists data in the new asset directory, this data will be available in the created task immdediatly.
+- Sync tasks with missing assets. The application, which has the original asset file name in every task, will check all asset paths and if a path does not exist, search for the asset file name (or the new asset directory, which has the same name) in the appropriate superdirectory.
+
+### Persistence
+The application will persist the following data as XML files once in a while. The autosave frequency can be set in the applications settings file. An admin can also save manually or create a backup, which will not be overriden on a new save operation.
 
 ## Low Priority
 ### Task/Asset Management
