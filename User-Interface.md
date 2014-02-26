@@ -14,6 +14,7 @@ At the moment the global filters unfold from the left side if the user clocks th
 - When scrolling down, the filters are not accessible anymore.
 - The specific-filters position is only valid if only a single list type is shown at any point in time.
 - Without the specific filter, the folding from the left side does not make much sense. For general and texture tasks there is NO specific filter at all.
+
 Possible solutions for public filter:
 - A screen-fixed filter icon. It expands public filter options on mouse-over and collapses on mouse-out.
  - Does not take away much space when not used (+)
