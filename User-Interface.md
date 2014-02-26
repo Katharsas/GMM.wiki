@@ -8,7 +8,7 @@
  - Big screen: All lists are shown next to each other.
 
 ### Filter design:
-At the moment the global filters unfold from the left side if the user clocks there. He can then change stuff and needs to hide the filter after that. Problems with this apprach:
+At the moment the global filters unfold from the left side if the user clocks there. He can then change stuff and needs to hide the filter after that. Problems with this approach:
 - The filters are hidden by default.
 - If unfolded, they make space below them unusable for the task list.
 - When scrolling down, the filters are not accessible anymore.
