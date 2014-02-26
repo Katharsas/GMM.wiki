@@ -18,7 +18,7 @@ Functionality for general tasks:
 - change of a task should notify the assigned team member, if he does not change the task himself
 - (only) used tags should be offered to the editing user when he wants to add a tag
 - It should be possible to use one title for multiple tasks, but the user should be warned when he tries
-- add comment to any task and remove own comments.
+- add comment to any task and remove/edit own comments.
 
 Additional functionality for model and texture tasks:
 - original file download (original file format)
