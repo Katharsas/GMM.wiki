@@ -61,9 +61,29 @@ The admin has the following options:
 
 ### Persistence
 The application will persist the following data as XML files once in a while. The autosave frequency can be set in the applications settings file. An admin can also save manually or create a backup, which will not be overriden on a new save operation.
+The directory for new assets and old assets will not be saved or backuped by the application, this needs to be done by hand, if necessary.
+- all task data for all tasks (no assets/files included, only links the them)
+- user profiles and settings for each individual user (filter settings, notifications, etc.)
+
+### Team/User management
+- The admin can add/deactivate/activate users and change their username. When a user is added/reactivated, the application will tell the admin an initial password, so the admin can forward the password to the user.
+- Only a user can change his own password
+- Passwords are saved by the application as hash via standard encryption lybrary
+- Users cannot be removed completely, as they are needed as author/assigned object for comments and tasks.
+
+### Usability
+- Task list should have a detailed and a small display mode.
+- On click a tasks display mode should change to super detailed.
+- The technical admin notification should be the first thing a logged in user always sees.
+- UI should be appealing and functional.
+- User should be able to switch between easy and detailed task search.
+
 
 ## Low Priority
 ### Task/Asset Management
 - multiple assigned team members
 - general file upload/download
 - quick links with target preview in comments/details (e.g. task)
+
+### Usability
+- in-site tutorial
