@@ -1,5 +1,5 @@
 ## High Priority
-# Task/Asset Management
+### Task/Asset Management
 Multiple task types including "texture", "3D model" and "general" with type specific funtionality.
 Information per general task:
 - title to identify the task easily
@@ -18,5 +18,5 @@ Operations for general tasks:
 
 
 ## Low Priority
-# Task/Asset Management
+### Task/Asset Management
 - multiple assigned team members
