@@ -44,7 +44,7 @@ Make sure Eclipse has access to the internet. To test that, you can access the E
 <b>Rightclick</b> on the eclipse project and hit <b>Run As -> Maven Build...</b><br/>
 Type <b>tomcat7:run</b>, hit <b>Apply</b> and <b>Run</b>:<br/>
 
-<img src="https://photos-2.dropbox.com/t/0/AAB1zUMZkRi8AYQ2NWF288ffz0QcDg5XkSZXiFlh-M4qsg/12/116209318/png/1024x768/3/1393880400/0/2/EclipseMaven_Turtorial.PNG/1dPBL-F-Okc6MFNN7ddD6eFqEqPPIM7XpqBRp9hqT9s"><br/><br/>
+<img src="https://photos-3.dropbox.com/t/0/AACGwL7yLKD1p07dprs7en92UpwFVmb4bE1LmBQag67bxg/12/116209318/png/1024x768/3/1393880400/0/2/EclipseMaven_Turtorial.PNG/ucaIBOmWnr9G0vRvQukJSOYxZQ09_HPshH8PJQbOApY"><br/><br/>
 
 You should now see the console logging output from the embedded tomcat server starting up and initializing the project servlet.<br/>
 Open your browser and type <b>localhost:8080/GMM</b> in the browsers adress bar.
