@@ -5,11 +5,15 @@ The Project is distributed via Git and hosted by GitHub.<br/>
 => GitHub Homepage: <a href="https://github.com/">https://github.com/</a>
 </p>
 <p>
-I recommend using the official GitHub Client for Windows or Mac, which can be found on the GitHub Homepage. Download and install it. Go to the clients options and set the directory for your local GitHub projects as you like:  
+I recommend using the official GitHub Client for Windows or Mac, which can be found on the GitHub Homepage. Download and install it. You may also need to create a GitHub account during installation. When installed, go to the clients options and set the directory for your local GitHub projects as you like:
+
  <img src="https://photos-3.dropbox.com/t/0/AADE7LHBSVe4GEbl4ltV_najIDbn8TGSj9ggtiVPGUfa3g/12/116209318/png/2048x1536/3/1393876800/0/2/GitHub_Tutorial.PNG/iaYeKd1eQ_mjtv90xlEQ4gOHAzOkYd_Z7Fu5tIreKrk"><br/><br/>
-  To clone the repository to your local GitHub client, just open the projects <a href="https://github.com/Katharsas/GMM">URL</a>
-and drag and drop the URL from your browser into the GitHub client.<br/>
-To commit changes, you need a GitHub account. This account can get permission to commit changes by the project owner (me).
+
+To clone the repository to your local GitHub client, just open the projects <a href="https://github.com/Katharsas/GMM">URL</a> and drag and drop the URL from your browser into the GitHub client:<br/>
+
+ <img src="https://photos-3.dropbox.com/t/0/AACQCYN0t0FE97E15sVcbQsHejhoSKB6-yfKssIzMttD1w/12/116209318/png/2048x1536/3/1393876800/0/2/GitHub_Tutorial_2.PNG/FMoW-wBUhlQ_kwPsOymJOIWEf3TfCiGHS9_jZjU8NHs"><br/><br/>
+
+To commit changes, you need a GitHub account. Ask the project owner (me) for getting permission to commit changes.
 </p>
 
 
