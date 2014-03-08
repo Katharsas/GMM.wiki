@@ -7,11 +7,11 @@ The Project is distributed via Git and hosted by GitHub.<br/>
 <p>
 I recommend using the official GitHub Client for Windows or Mac, which can be found on the GitHub Homepage. Download and install it. You may also need to create a GitHub account during installation. When installed, go to the clients options and set the directory for your local GitHub projects as you like:
 
-<img src="https://www.dropbox.com/s/kkgp3ec1olu333e/GitHub_Tutorial.PNG"><br/><br/>
+<img src="https://dl.dropboxusercontent.com/sh/pjizmmrofbflyjm/22G8WSkJMN/GitHub_Tutorial.PNG?token_hash=AAGKuTC0qGKsp0jcDyZH2hnHtw8xb-TQfAByef2QE21zYg"><br/><br/>
 
 To clone the repository to your local GitHub client, just open the projects <a href="https://github.com/Katharsas/GMM">URL</a> and drag and drop the URL from your browser into the GitHub client:<br/>
 
-<img src="https://photos-3.dropbox.com/t/0/AACQCYN0t0FE97E15sVcbQsHejhoSKB6-yfKssIzMttD1w/12/116209318/png/2048x1536/3/1393876800/0/2/GitHub_Tutorial_2.PNG/FMoW-wBUhlQ_kwPsOymJOIWEf3TfCiGHS9_jZjU8NHs"><br/><br/>
+<img src="https://dl.dropboxusercontent.com/sh/pjizmmrofbflyjm/i_pq-sp4Rj/GitHub_Tutorial_2.PNG?token_hash=AAGKuTC0qGKsp0jcDyZH2hnHtw8xb-TQfAByef2QE21zYg"><br/><br/>
 
 To commit changes, you need a GitHub account. Ask the project owner (me) for getting permission to commit changes.
 </p>
@@ -44,7 +44,7 @@ Make sure Eclipse has access to the internet. To test that, you can access the E
 <b>Rightclick</b> on the eclipse project and hit <b>Run As -> Maven Build...</b><br/>
 Type <b>tomcat7:run</b>, hit <b>Apply</b> and <b>Run</b>:<br/>
 
-<img src="https://photos-3.dropbox.com/t/0/AACGwL7yLKD1p07dprs7en92UpwFVmb4bE1LmBQag67bxg/12/116209318/png/1024x768/3/1393880400/0/2/EclipseMaven_Turtorial.PNG/ucaIBOmWnr9G0vRvQukJSOYxZQ09_HPshH8PJQbOApY"><br/><br/>
+<img src="https://dl.dropboxusercontent.com/sh/pjizmmrofbflyjm/FTTRJthAXh/EclipseMaven_Turtorial.PNG?token_hash=AAGKuTC0qGKsp0jcDyZH2hnHtw8xb-TQfAByef2QE21zYg"><br/><br/>
 
 You should now see the console logging output from the embedded tomcat server starting up and initializing the project servlet.<br/>
 Open your browser and type <b>localhost:8080/GMM</b> in the browsers adress bar.
