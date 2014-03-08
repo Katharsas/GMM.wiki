@@ -31,6 +31,10 @@ File -> Import -> Maven -> Existing Maven Projects -> Next</b>
 <p>
 Select the folder of your local git project repository that your created in the SCM Setup. If you used the GitHub official client, the path to the project folder can be found in the clients options. Make sure the pom.xml of the project is selected and hit <b>Finish</b>. The project should now appear in your project explorer.
 </p>
+<p>
+If Eclipse treats your project as a Git project, you should also disable this as you already use the GitHub client and don't need the clients functionality twice:<br/>
+<b>Rightclick</b> on the eclipse project and hit <b>Team -> Disconnect</b>
+</p>
 
 <br/>
 <h3>3. Run the project</h3>
