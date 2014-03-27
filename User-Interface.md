@@ -31,4 +31,5 @@ Possible solutions for public filter:
 
 > Better apprach:
 > Classical border/spaceless menu right on the top of the page. Margins left an right only INSIDE the working area, not outside of it. Basically remove the white area and maybe make the black area white.
+
 fixed
