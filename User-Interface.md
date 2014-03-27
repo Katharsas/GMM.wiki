@@ -16,6 +16,7 @@ At the moment the global filters unfold from the left side if the user clocks th
 - Without the specific filter, the folding from the left side does not make much sense. For general and texture tasks there is NO specific filter at all.
 
 Possible solutions for public filter:
+- In collapsed state the filter menu name is displayed vertically. It turns 90° on click to normale psition. Specific filter appears whenever 3D model tasks are visible.
 - A screen-fixed filter icon. It expands public filter options on mouse-over and collapses on mouse-out.
  - Does not take away much space when not used (+)
  - Hidden by default, not very visible (-)
