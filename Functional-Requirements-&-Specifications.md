@@ -72,10 +72,10 @@ The directory for new assets and old assets will not be saved or backuped by the
 - user profiles and settings for each individual user (filter settings, notifications, etc.)
 
 ### Team/User management
-- The admin can add/deactivate/activate users and change their username. When a user is added/reactivated, the application will tell the admin an initial password, so the admin can forward the password to the user.
-- Only a user can change his own password
+- The admin can add/deactivate/activate users and change their username. He can also generate a new random initial password to forward to the user.
+- Only a user can change and define his own password as he likes.
 - Passwords are saved by the application as hash via standard encryption lybrary
-- Users cannot be removed completely, as they are needed as author/assigned object for comments and tasks.
+- Users cannot be removed completely, as they are needed as author/assigned object for comments and tasks. When removed, their name may be shown as "Removed" or similar.
 
 ### Usability
 - Task list should have a detailed and a small display mode.
