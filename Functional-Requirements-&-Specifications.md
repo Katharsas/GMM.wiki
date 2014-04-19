@@ -25,21 +25,21 @@ Functionality for general tasks:
 - add comment to any task and remove/edit own comments.
 
 Additional functionality for model and texture tasks:
-- original file download (original file format)
-- new file upload, all new uploaded files get stored (asset versioning, wip file format), original file name and upload date gets stored.
-- all versions of new uploaded files can be downloaded or erased (asset version control)
-- quick operation for deleting all new files apart from the newest
+- original asset download (original file format)
+- new asset upload (original file format)
+- all new assets can be downloaded or deleted
+- quick operation for deleting all new files apart from the newest (clean)
 - quick operation for downloading newest
 
 Additional information for texture tasks:
-- original texture preview
+- original texture preview (if exists)
 - new texture preview (if exists)
-- model tasks which use this texture
+- show model tasks which use this texture
 
 Additional information for 3D model tasks:
-- texture tasks with textures which are used by this model
-- original model preview (if possible)
-- new model preview (if exists and if possible)
+- show texture tasks with textures which are used by this model
+- original model preview (if exists)
+- new model preview (if exists)
 - screenshots
 
 Additional functionality for 3D model tasks:
