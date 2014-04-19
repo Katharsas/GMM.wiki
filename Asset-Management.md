@@ -1,5 +1,5 @@
 Goals:
-- Provide means of storing asset and wip data for any kinf od data the user may want to share
+- Provide means of storing asset and wip data or any kind of data the user may want to share
 - Generate files to be able to deliver previews or in-browser-inspection of the assets or similar files in a very short time (realtime).
 - Small memory footprint (there are lots of assets).
 
