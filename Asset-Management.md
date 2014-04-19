@@ -13,5 +13,5 @@ As the folder name contains ".tga", this is an asset folder, not a simple folder
  * 001_namebyuser.tga
  * 002_anothernamebyuser.tga
  * 003_whatever.tga
-* wip
+* wip  
  Contains everything else the user wants to add to this task, including work-in-progress-files etc. Nothing will be renamed, nothing in this folder will be generated or otherwise used by the programm. It serves as Texture-Task-attached upload space for anything.
