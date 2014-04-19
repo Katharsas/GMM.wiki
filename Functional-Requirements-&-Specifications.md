@@ -57,7 +57,7 @@ Additional functionality for 3D model tasks:
 - Users can switch off public notifications
 
 ### Automatic asset import
-Model und texture tasks MUST be created via asset import. All original asset must lie in a specific file directory (which is specified in the applications settings file). This directory can only be modified by hand (ftp). 
+Model und texture tasks usually are created via asset import. Its also possible to create a completely new asset without original. All original asset must lie in a specific file directory (which is specified in the applications settings file). This directory can only be modified by hand (ftp). 
 The application will copy the asset directory structure to another place (for new assets), but not the original assets themselves. It will not sync changes, so original assets which are moved may break things.
 The admin has the following options:
 - Delete the new assets and create a new directory structure copy fro new assets.
