@@ -1,3 +1,8 @@
+Goals:
+- Provide means of storing asset and wip data for any kinf od data the user may want to share
+- Generate files to be able to deliver previews or in-browser-inspection of the assets or similar files in a very short time (realtime).
+- Small memory footprint (there are lots of assets).
+
 ### Texture Tasks - New Asset Folder structure
 
 Folder with asset file name (e.g. OLDHUT_PLANKS_01.TGA)
