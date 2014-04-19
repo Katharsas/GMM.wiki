@@ -1,5 +1,5 @@
-# Texture Tasks
-## New Asset Folder structure
+## Texture Tasks
+### New Asset Folder structure
 
 Folder with asset file name (e.g. OLDHUT_PLANKS_01.TGA)
 As the folder name contains ".tga", this is an asset folder, not a simple folder. The Folder has following structure:
