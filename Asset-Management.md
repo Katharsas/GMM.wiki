@@ -19,7 +19,7 @@ As the folder name contains ".tga", this is an asset folder, not a simple folder
  * 003_whatever.tga
 * wip  
  Contains everything else the user wants to add to this task, including work-in-progress-files etc. Nothing will be renamed, nothing in this folder will be generated or otherwise used by the programm. It serves as Texture-Task-attached upload space for anything.
-
-
+  
+  
 The original asset previews must be created on task creation (asset import). The new asset previews must be created whenever a new asset is being uploaded or deleted. Both previews may not be existent (original not available if it is a completely new asset).  
 So presentation of previews must be designed for 4 cases. (both, only old, only new, nothing)
