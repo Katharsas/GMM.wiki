@@ -24,3 +24,5 @@ As the folder name contains ".tga", this is an asset folder, not a simple folder
 <br/>
 The original asset previews must be created on task creation (asset import). The new asset previews must be created whenever a new asset is being uploaded or deleted. Both previews may not be existent (original not available if it is a completely new asset).  
 So presentation of previews must be designed for 4 cases. (both, only old, only new, nothing)
+
+Loading Targa Files (TGA): https://github.com/tmyroadctfig/com.realityinteractive.imageio.tga
