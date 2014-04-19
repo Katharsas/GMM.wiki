@@ -5,7 +5,7 @@ Goals:
 
 ### Texture Tasks - New Asset Folder structure
 
-Folder with asset file name (e.g. OLDHUT_PLANKS_01.TGA) for each asset.
+Folder with asset file name (e.g. OLDHUT_PLANKS_01.TGA) for each asset.  
 As the folder name contains ".tga", this is an asset folder, not a simple folder. The Folder has following structure:
 * preview
  * file with original asset small preview (e.g. original_small.jpg)
