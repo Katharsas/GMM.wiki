@@ -93,6 +93,7 @@ The directory for new assets and old assets will not be saved or backuped by the
 
 ### model / texture tasks
 - automatically parse 3d models for used textures
+- "Add to gallery" function for texture tasks (gallery needed first though)
 
 ### Usability
 - in-site tutorial
