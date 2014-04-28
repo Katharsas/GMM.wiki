@@ -12,6 +12,17 @@ Also have a look at:
 * [Asset Management Specification](https://github.com/Katharsas/GMM/wiki/Asset-Management)
 * [UI Mockups](https://github.com/Katharsas/GMM/wiki/UI-Mockups)
 * [User Interface Ideas](https://github.com/Katharsas/GMM/wiki/User-Interface-Ideas)
-
-  
+<br/>
+Technical Details:
+The software is developed using
+* Spring MVC (Controller, View),
+* Spring Security (Authentication),
+* JSP (View),
+* Java 1.7 (Domain Model, Service, Controller),
+* XStream (Object to XML serializer as "Database")
+* Reality Interactive's ImageIO TGA library ([GitHub](https://github.com/tmyroadctfig/com.realityinteractive.imageio.tga)) (Targa loading)
+* ImgScalr (Image scaling)
+* JQuery, jqueryFileTree plugin
+* Greensock
+<br/>
 If you want to build and try out the project, there is the [**Developers Environment Setup Guide**](https://github.com/Katharsas/GMM/wiki/Developers-Environment-Setup-Guide), which will get you started in no time.
