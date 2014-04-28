@@ -1,5 +1,3 @@
-## Problems & Ideas
-
 ### Task list design possibilities:
 - The selected list gets splitted into multiple lists depending on screen width. (current design)
 - Multiple lists (up to 3) can be selected, the bigger the more:
