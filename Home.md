@@ -13,7 +13,8 @@ Also have a look at:
 * [UI Mockups](https://github.com/Katharsas/GMM/wiki/UI-Mockups)
 * [User Interface Ideas](https://github.com/Katharsas/GMM/wiki/User-Interface-Ideas)
 <br/>
-Technical Details:
+  
+Technical Details:  
 The software is developed using
 * Spring MVC (Controller, View),
 * Spring Security (Authentication),
@@ -24,5 +25,6 @@ The software is developed using
 * ImgScalr (Image scaling)
 * JQuery, jqueryFileTree plugin
 * Greensock
-<br/>
+<br/>  
+
 If you want to build and try out the project, there is the [**Developers Environment Setup Guide**](https://github.com/Katharsas/GMM/wiki/Developers-Environment-Setup-Guide), which will get you started in no time.
