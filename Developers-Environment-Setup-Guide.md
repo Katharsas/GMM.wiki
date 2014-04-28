@@ -20,7 +20,7 @@ To commit changes, you need a GitHub account. Ask the project owner (me) for get
 <br/>
 <h3>2. IDE Setup</h3>
 <p>
-As this project is an Apache Maven web application written in Java, so your IDE should support Maven.
+As this project is an Apache Maven web application written in Java, your IDE should support Maven.
 I recommend using the Eclipse IDE for Java EE Developers, which an be found at
 <a href="https://www.eclipse.org/downloads/">www.eclipse.org/downloads/</a>. It includes maven integration via m2e by default.
 </p>
