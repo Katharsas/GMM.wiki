@@ -8,16 +8,10 @@ If you are interested in the details and the design of the GMM, you are at the r
 <br/>
 There is a page with a big list called [**Functional Requirements & Specifications**](https://github.com/Katharsas/GMM/wiki/Functional-Requirements-&-Specifications). It might be a good start to understand the kind and goal of the software.  
 <br/>
-If you want to build and try out the project, there is the [**Developers Environment Setup Guide**](https://github.com/Katharsas/GMM/wiki/Developers-Environment-Setup-Guide), which will get you started in no time.  
-<br/>
-<br/>
-Also have a look at:  
-* [Asset Management Specification](https://github.com/Katharsas/GMM/wiki/Asset-Management)
-* [UI Mockups](https://github.com/Katharsas/GMM/wiki/UI-Mockups)
-* [User Interface Ideas](https://github.com/Katharsas/GMM/wiki/User-Interface-Ideas)
-<br/>
+If you want to build the project, there is the [**Developers Environment Setup Guide**](https://github.com/Katharsas/GMM/wiki/Developers-Environment-Setup-Guide), which will get you started in no time. If you just want to try it out without building the app yourself, you can apply for testing now. Contact me via the [Forum](http://forum.worldofplayers.de/forum/threads/1295046-Gothic-Mod-Manager) (just write a PM to user 'Kellendil').<br/><br/>
+
   
-The software is developed using
+This software is developed using
 * Spring MVC (Controller, View),
 * Spring Security (Authentication),
 * JSP (View),
@@ -27,4 +21,5 @@ The software is developed using
 * ImgScalr (Image scaling)
 * JQuery, jqueryFileTree plugin
 * Greensock (js animation)
+* Blender (3D model conversion)
 <br/>  
