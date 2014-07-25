@@ -62,7 +62,7 @@ The application will copy the asset directory structure to another place (for ne
 The admin has the following options:
 - When deleting an texture/model task, he can choose to also delete the related directory for new assets.
 - Delete all general OR model OR texture tasks (for fresh setup, with warning!) at once.
-- Import textures or models from a directory. He can choose a subdirectory of the original asset super directory. The application creates the tasks and links them to the original assets and creates the directory copies for these assets, where it will place new assets and task data (see https://github.com/Katharsas/GMM/wiki/Asset-Management). It will automatically find the new directory via the link to the old asset.
+- Import textures or models from a directory. He can choose a subdirectory of the original asset super directory. The application creates the tasks and links them to the original assets and creates the directory copies for these assets, where it will place new assets and task data (see https://github.com/Katharsas/GMM/wiki/Specification-for-assets). It will automatically find the new directory via the link to the old asset.
 If there already exists data in the new asset directory, this data will be available in the created task immediatly.
 
 ### Persistence
