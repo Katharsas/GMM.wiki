@@ -1,3 +1,5 @@
+This roadmap is subject to change!
+
 ### Major Version 1.0
 - General tasks
 - Texture tasks
