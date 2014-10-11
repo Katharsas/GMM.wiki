@@ -1,5 +1,6 @@
 ### Task list design possibilities:
-- The selected list gets splitted into multiple lists depending on screen width. (current design)
+- Just one list (current design)
+- The selected list gets splitted into multiple lists depending on screen width.
 - Multiple lists (up to 3) can be selected, the bigger the more:
  - Small screen: The user can choose between the tabs "general", "models" and "textures" to bring up the according task list.
  - Mid screen: The user can choose between the tabs to hide this tab, the other two tabs will be shown.
