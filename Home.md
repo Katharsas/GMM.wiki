@@ -6,7 +6,7 @@ Therefore we need to be able to manage all our tasks and a lot of game assets (t
 <br/>
 If you are interested in the details and the design of the GMM, you are at the right place. Keep in mind, this software is pretty much a solo-project, so i don't spend too much time filling the Wiki and everything is work-in-progress. There is a page called [**Specification list**](https://github.com/Katharsas/GMM/wiki/Specification-list). It might be a good start to understand the kind and goal of the software.  
 <br/>
-If you want to build the project, there is the [**Project Setup Guide**](https://github.com/Katharsas/GMM/wiki/Project-Setup-Guide), which will get you started in no time. If you just want to have a look without building the app yourself, you can download on of the releases with embedded server from the [**Releases page**](https://github.com/Katharsas/GMM/releases).
+If you want to build the project, there is the [**Project Setup Guide**](https://github.com/Katharsas/GMM/wiki/Project-Setup-Guide), which will get you started in no time. If you just want to have a look without building the app yourself, you can download on of the releases with embedded server from the [**Releases page**](https://github.com/Katharsas/GMM/releases).  
 You can also apply for testing now to get access to our testing server. Contact me via the [Forum](http://forum.worldofplayers.de/forum/threads/1295046-Gothic-Mod-Manager) (just write a post or a PM to user 'Kellendil').<br/><br/>
 
   
