@@ -12,7 +12,7 @@ If you want to build the project, there is the [**Project Setup Guide**](https:/
 This software is developed using
 * Spring MVC (Controller, View),
 * Spring Security (Authentication),
-* JSP (View),
+* JSP & FreeMarker (View),
 * Java 1.7 (Domain Model, Service, Controller),
 * XStream (Object to XML serializer as "Database")
 * Reality Interactive's ImageIO TGA library ([GitHub](https://github.com/tmyroadctfig/com.realityinteractive.imageio.tga)) (Targa loading)
