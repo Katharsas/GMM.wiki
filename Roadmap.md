@@ -3,7 +3,7 @@ This roadmap is subject to change!
 ### Major Version 1.0
 __Feature stop__
 Included features & fixes: 
-#22, #24, #26, #28, #30, #31, #44, #47, #56, #57, #58, #59
+- #22, #24, #26, #28, #30, #31, #44, #47, #56, #57, #58, #59
 
 Rough feature description:  
 - General tasks
