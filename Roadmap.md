@@ -1,12 +1,15 @@
 This roadmap is subject to change!
 
 ### Major Version 1.0
+__Feature stop__
+Included features & fixes: #22, #24, #26, #28, #30, #31, #44, #47, #56, #57, #58, #59
 - General tasks
 - Texture tasks
 - Model tasks
 - Task file upload/download
 - User management
 - Task persistence managment
+- Asset Task Dependencies
 
 ### Major Version 2.0
 - Notifications & Email
