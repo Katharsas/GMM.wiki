@@ -13,11 +13,13 @@ Rough feature description:
 - User management
 - Task persistence managment
 - Asset Task Dependencies
+- Linkable components
 
 ### Major Version 2.0
 - Notifications & Email
-- Task Dependencies/Nested tasks
+- General Task Dependencies
+- File "Cloud"
 
 ### Major Version 3.0
 - Markdown text editors
-- Linkable components
+- Full WebSocket Server-Client Communication
