@@ -10,15 +10,19 @@ If you want to build the project, there is the [**Project Setup Guide**](https:/
 You can also apply for testing now to get access to our testing server. Contact me via the [Forum](http://forum.worldofplayers.de/forum/threads/1295046-Gothic-Mod-Manager) (just write a post or a PM to user 'Kellendil').<br/><br/>
 
   
-This software is developed using
+This software is developed using...  
+__Server-side:__
 * Spring MVC (Controller, View),
 * Spring Security (Authentication),
 * JSP & FreeMarker (View),
-* Java 1.7 (Domain Model, Service, Controller),
+* Java 1.7/1.8 (Domain Model, Service, Controller),
 * XStream (Object to XML serializer for persistence)
 * Reality Interactive's ImageIO TGA library ([GitHub](https://github.com/tmyroadctfig/com.realityinteractive.imageio.tga)) (Targa loading)
 * ImgScalr (Image scaling)
+* Blender (3D model conversion)  
+
+__Client-side:__
 * JQuery, jqueryFileTree plugin
 * Greensock (js animation)
-* Blender (3D model conversion)
+* SASS (CSS preprocessor)
 <br/>  
