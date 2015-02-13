@@ -1,10 +1,14 @@
 ### Task list design possibilities:
-- Just one list (current design)
+- Just one list (current design), make it centered
 - The selected list gets splitted into multiple lists depending on screen width.
-- Multiple lists (up to 3) can be selected, the bigger the more:
- - Small screen: The user can choose between the tabs "general", "models" and "textures" to bring up the according task list.
- - Mid screen: The user can choose between the tabs to hide this tab, the other two tabs will be shown.
- - Big screen: All lists are shown next to each other.
+
+> - Multiple lists (up to 3) can be selected, the bigger the more:
+>  - Small screen: The user can choose between the tabs "general", "models" and "textures" to bring up the according task list.
+>  - Mid screen: The user can choose between the tabs to hide this tab, the other two tabs will be shown.
+>  - Big screen: All lists are shown next to each other
+
+Way to complicated and not good for fast switching on mid/big screen
+
 
 ### Filter design:
 At the moment the global filters unfold from the left side if the user clocks there. He can then change stuff and needs to hide the filter after that. Problems with this approach:
