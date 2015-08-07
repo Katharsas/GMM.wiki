@@ -15,7 +15,7 @@ __Server-side:__
 * Spring MVC (Controller, View),
 * Spring Security (Authentication),
 * JSP & FreeMarker (View),
-* Java 1.7/1.8 (Domain Model, Service, Controller),
+* Java 8 (Domain Model, Service, Controller),
 * XStream (Object to XML serializer for persistence)
 * Reality Interactive's ImageIO TGA library ([GitHub](https://github.com/tmyroadctfig/com.realityinteractive.imageio.tga)) (Targa loading)
 * ImgScalr (Image scaling)
