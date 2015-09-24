@@ -41,7 +41,7 @@ If Eclipse treats your project as a Git project, you should also disable this as
 Make sure Eclipse has access to the internet. To test that, you can access the Eclipse Marketplace in Eclipse via <b>Help -> Eclipse Marketplace</b>
 </p>
 <p>
-<b>Rightclick</b> on the eclipse project and hit <b>Maven -> Update Project...</b><br/> Make sure Offline is NOT selected, but everything else is selected. Then hit <b>OK</b>.You should do this whenever the pom.xml changes.
+<b>Rightclick</b> on the eclipse project and hit <b>Maven -> Update Project...</b><br/> Make sure Offline is NOT selected, but everything else is selected. Then hit <b>OK</b>.
 </p>
 <p>
 <b>Rightclick</b> on the eclipse project and hit <b>Run As -> Maven Build...</b><br/>
