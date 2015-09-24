@@ -49,7 +49,7 @@ Type <b>tomcat7:run</b>, hit <b>Apply</b> and <b>Run</b>:<br/>
 
 <img src="https://dl.dropboxusercontent.com/sh/pjizmmrofbflyjm/FTTRJthAXh/EclipseMaven_Turtorial.PNG?token_hash=AAGKuTC0qGKsp0jcDyZH2hnHtw8xb-TQfAByef2QE21zYg"><br/><br/>
 
-You should now see the console logging output from the embedded tomcat server starting up and initializing the project servlet.<br/>
-Open your browser and type <b>localhost:8080/GMM</b> in the browsers adress bar.
+You should now see the console logging output from maven and gulp while the project is getting built. When doing this for the first time, this may take several minutes. After the build is complete you should see the logs from the embedded tomcat server starting up and initializing the project servlet. <br/>
+Now open your browser and type <b>localhost:8080/GMM</b> in the browsers adress bar.
 You should now see the applications login screen. Use the default user account with name "admin" and password "admin" to login.
 </p>
