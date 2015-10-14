@@ -24,7 +24,7 @@ __Server-side:__
 __Client-side:__
 * JQuery, jqueryFileTree plugin
 * Greensock (js animation)
-* SASS (CSS preprocessor)
+* SASS (CSS extension)
 * Node/NPM + Gulp (for frontend builds)
 * Babel (ES6 to commonjs compiler)
 * Browserify (commonjs to browser compiler)
