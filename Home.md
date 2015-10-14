@@ -12,6 +12,7 @@ You can also apply for testing now to get access to our testing server. Contact 
   
 This software is developed using...  
 __Server-side:__
+* Maven (builder)
 * Spring MVC (Controller, View),
 * Spring Security (Authentication),
 * JSP & FreeMarker (View),
