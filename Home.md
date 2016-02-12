@@ -20,7 +20,7 @@ __Server-side:__
 * XStream (Object to XML serializer for persistence)
 * Reality Interactive's ImageIO TGA library ([GitHub](https://github.com/tmyroadctfig/com.realityinteractive.imageio.tga)) (Targa loading)
 * ImgScalr (Image scaling)
-* Blender (3D model conversion)  
+* Blender (3D model conversion) with Kerrax plugin
 
 __Client-side:__
 * JQuery, jqueryFileTree plugin
