@@ -1,5 +1,5 @@
 <br/>
-<h3>1. SCM Setup</h3>
+<h3>1. VCS Setup</h3>
 <p>
 The Project is distributed via Git and hosted by GitHub.<br/>
 => GitHub Homepage: <a href="https://github.com/">https://github.com/</a>
