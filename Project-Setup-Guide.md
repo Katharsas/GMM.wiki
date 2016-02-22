@@ -11,7 +11,7 @@ I recommend using the official GitHub Client for Windows or Mac, which can be fo
 
 To clone the repository to your local GitHub client, just open the projects <a href="https://github.com/Katharsas/GMM">URL</a> and drag and drop the URL from your browser into the GitHub client:<br/>
 
-<img src="https://dl.dropboxusercontent.com/sh/pjizmmrofbflyjm/i_pq-sp4Rj/GitHub_Tutorial_2.PNG?token_hash=AAGKuTC0qGKsp0jcDyZH2hnHtw8xb-TQfAByef2QE21zYg"><br/><br/>
+<img src="https://www.dropbox.com/s/mpy6sohd78xd582/GitHub_Tutorial_2.PNG?dl=1"><br/><br/>
 
 To commit changes, you need a GitHub account. Ask the project owner (me) for getting permission to commit changes.
 </p>
@@ -47,7 +47,7 @@ Make sure Eclipse has access to the internet. To test that, you can access the E
 <b>Rightclick</b> on the eclipse project and hit <b>Run As -> Maven Build...</b><br/>
 Type <b>tomcat7:run</b>, hit <b>Apply</b> and <b>Run</b>:<br/>
 
-<img src="https://dl.dropboxusercontent.com/sh/pjizmmrofbflyjm/FTTRJthAXh/EclipseMaven_Turtorial.PNG?token_hash=AAGKuTC0qGKsp0jcDyZH2hnHtw8xb-TQfAByef2QE21zYg"><br/><br/>
+<img src="https://www.dropbox.com/s/7jhjygw9z3xu5mo/EclipseMaven_Turtorial.PNG?dl=1"><br/><br/>
 
 You should now see the console logging output from maven and gulp while the project is getting built. When doing this for the first time, this may take several minutes. <br/>
 After the build has successfully completed (which will be indicated in the console very clearly) you should see the logs from the embedded tomcat server starting up and initializing the project servlet. <br/><br/>
