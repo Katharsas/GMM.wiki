@@ -14,6 +14,7 @@ Limitations:
 - Only the newest version of multiple version of a new asset will have an in-browser preview
 
 ### Folder Structure
+## test
 
 Folder with asset file name (e.g. OLDHUT_PLANKS_01.TGA) for each asset.  
 As the folder name contains ".tga", this is an asset folder, not a simple folder. The Folder has following structure:
