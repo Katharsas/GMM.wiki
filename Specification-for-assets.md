@@ -6,7 +6,7 @@
 - Allow storing & sharing any additional arbitrary files for each asset conversion process.
 - Any files should be linkable and downloadable for any logged in user.
 - Avoid using too much disk space (there are a lot of assets, and they aint small).
-- Automatic import of all assets from the original game, creating a bunch of.
+- Automatic import of all assets from the original game, creating a bunch of asset tasks.
 - Original assets are only read, never written, and stored in a seperate folder than new assets (allowed to be read-only), because there is no reason for them be changed by the GMM.
 
 Limitations:
