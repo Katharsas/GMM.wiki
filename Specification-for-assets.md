@@ -63,4 +63,4 @@ For this to work, deleting a task must not delete any of the corresponding new a
  * Integrate previews into hompage old-vs.-new slider gallery or into a homepage 3D gallery.
 
 ---
-Concrete features and issues are grouped here: https://github.com/Katharsas/GMM/milestones/Files%20and%20Assets
+Concrete features and issues: https://github.com/Katharsas/GMM/milestones/Files%20and%20Assets
