@@ -7,6 +7,7 @@
 - Any files should be linkable and downloadable for any logged in user.
 - Avoid using too much disk space (there are a lot of assets, and they aint small).
 - Automatic import of all assets from the original game, creating a bunch of asset tasks.
+- Show dependency of a 3D model on its textures for every texture/model.
 - Original assets are only read, never written, and stored in a seperate folder than new assets (allowed to be read-only), because there is no reason for them be changed by the GMM.
 
 Limitations:
