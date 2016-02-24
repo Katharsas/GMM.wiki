@@ -14,7 +14,7 @@ Limitations:
 - Assets without a task do not exist. An asset is either an original, an overhauled or a completly new asset and always belongs to an asset task.
 - Only the newest version of multiple versions of a new asset will have an in-browser preview.
 
-## Realization: Folder Structure
+## Realization: Folders
 #### Original assets
 
 The original asset folder just contains an arbitrary folder structure filled with all the textures and meshes from the original game in original file format (.tga, .3DS).
@@ -38,6 +38,14 @@ An asset folder has the following structure:
  Contains everything else the user wants to add to this task, including work-in-progress-files etc. Nothing will be renamed, nothing in this folder will be generated or otherwise used by the programm. It serves as asset-task-attached upload space for anything.
 
 The base directories (here "original" and "new") are configurable in a config file and relative to the workspace directory of the GMM.
+
+#### Import
+
+The admin can select multiple original assets for import. The GMM will then automatically create asset tasks from them, check for conflicts with existing assets and, if no conflicst occur, add them. If 
+
+Changes in either of the directories (e.g. changing an existing asset path) are not synced with each other, so moving around existing folders is probably a bad idea. If an asset path is changed coherently in both directories, the corresponding task should be deleted before and re-imported after the directory change.
+
+For this to work, deleting a task must not delete any of the corresponding new asset files. Instead, on import of an original asset, the user will be asked how to dealt with already existing new asset folders.
 
 ## Notes
 #### Previews
