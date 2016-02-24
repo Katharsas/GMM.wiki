@@ -15,11 +15,11 @@ Limitations:
 - Only the newest version of multiple version of a new asset will have an in-browser preview.
 
 ## Realization: Folder Structure
-### Original assets
+#### Original assets
 
 The original asset folder just contains an arbitrary folder structure filled with all the textures and meshes from the original game in original file format (.tga, .3DS).
 
-### New assets
+#### New assets
 
 The new asset folder is a copy of the original asset folder structure with folders instead of assets. E.g. an original asset my be available at path "original/textures/misc/OLDHUT_PLANKS_01.TGA".
 
@@ -38,12 +38,12 @@ An asset folder has the following structure:
  Contains everything else the user wants to add to this task, including work-in-progress-files etc. Nothing will be renamed, nothing in this folder will be generated or otherwise used by the programm. It serves as asset-task-attached upload space for anything.  
 
 ## Notes
-### Previews
+#### Previews
 * The original asset previews must be created on task creation (asset import).
 * The new asset previews must be created whenever a new asset is being uploaded or deleted.
 * Both previews may not be existent (original not available if it is a completely new asset).
 
-### Dependencies
+#### Dependencies
 * Since every asset is identified only by its name ingame, not by its path, multiple assets with the same name cannot be allowed.
 * A 3D model does not specify wether it depends on an original or a new texture. Original 3D models always depend on original textures, whereas new 3D models prefer to depend on new textures, but may depend on an original texture if a new one ist not available.
 
