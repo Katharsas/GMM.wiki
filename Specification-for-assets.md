@@ -1,10 +1,18 @@
 Goals:
-- Provide funtionality for storing & sharing asset and wip data or any kind of data that relates to a specific asset
-- Generate files to be able to deliver previews or in-browser-inspection of the assets or similar files in a very short time (realtime).
-- Any files should be linkable and downloadable for anyone (if logged in).
+- Every asset conversion "original -> new" is a task. For each asset type, a corresponding task type exists.
+- The task that corresponds to a pair of assets allows easy comparison of original vs new (and is called "asset task").
+- Completely new assets that aren't linked to an original are represented as conversion tasks without original.
+- In-browser preview of every original and new asset, updating as the assets get updated (near realtime).
+- Allow storing & sharing any additional arbitrary files for each asset conversion process (wip data).
+- Any files should be linkable and downloadable for any logged in user (easy access, integration).
 - Small memory footprint (there are lots of assets).
+- Automatic import of all assets from the original game, creating a bunch of .
 
-### Texture Tasks - New Asset Folder structure
+Limitations:
+- Assets without a task do not exist. An asset is either an original, an overhauled or a completly new asset and always belongs to an asset task.
+- Only the newest version of multiple version of a new asset will have an in-browser preview
+
+### Folder Structure
 
 Folder with asset file name (e.g. OLDHUT_PLANKS_01.TGA) for each asset.  
 As the folder name contains ".tga", this is an asset folder, not a simple folder. The Folder has following structure:
