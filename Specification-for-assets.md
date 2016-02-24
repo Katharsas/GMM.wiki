@@ -34,7 +34,7 @@ An asset folder has the following structure:
  * 001_OLDHUT_PLANKS_01.TGA
  * 002_OLDHUT_PLANKS_01.TGA
 * wip  
- Contains everything else the user wants to add to this task, including work-in-progress-files etc. Nothing will be renamed, nothing in this folder will be generated or otherwise used by the programm. It serves as Texture-Task-attached upload space for anything.  
+ Contains everything else the user wants to add to this task, including work-in-progress-files etc. Nothing will be renamed, nothing in this folder will be generated or otherwise used by the programm. It serves as asset-task-attached upload space for anything.  
 
 <br/>
 The original asset previews must be created on task creation (asset import). The new asset previews must be created whenever a new asset is being uploaded or deleted. Both previews may not be existent (original not available if it is a completely new asset).  
