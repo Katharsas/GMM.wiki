@@ -59,12 +59,6 @@ Additional functionality for 3D model tasks:
 ### Automatic asset import
 See https://github.com/Katharsas/GMM/wiki/Specification-for-assets
 
-The admin has the following options:
-- When deleting an texture/model task, he can choose to also delete the related directory for new assets.
-- Delete all general OR model OR texture tasks (for fresh setup, with warning!) at once.
-- Import textures or models from a directory. He can choose a subdirectory of the original asset super directory. The application creates the tasks and links them to the original assets and creates the directory copies for these assets, where it will place new assets and task data (see https://github.com/Katharsas/GMM/wiki/Specification-for-assets). It will automatically find the new directory via the link to the old asset.
-If there already exists data in the new asset directory, this data will be available in the created task immediatly.
-
 ### Persistence
 The application will persist the following data as human readable XML once in a while. The autosave frequency can be set in the applications settings file. An admin can also save manually or create a backup, which will not be overriden on a new save operation.
 The directory for new assets and old assets will not be saved or backuped by the application, this needs to be done by hand, if necessary.
