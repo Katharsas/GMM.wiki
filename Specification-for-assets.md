@@ -62,4 +62,5 @@ For this to work, deleting a task must not delete any of the corresponding new a
  * A lot of textures are just a blend of multiple other textures. This could be represented as special typ of dependency between texture tasksm which would made it easier to update blend textures on texture changes.
  * Integrate previews into hompage old-vs.-new slider gallery or into a homepage 3D gallery.
 
+---
 Concrete features and issues are grouped here: https://github.com/Katharsas/GMM/milestones/Files%20and%20Assets
