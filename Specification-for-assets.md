@@ -13,7 +13,7 @@ Limitations:
 - Assets without a task do not exist. An asset is either an original, an overhauled or a completly new asset and always belongs to an asset task.
 - Only the newest version of multiple version of a new asset will have an in-browser preview.
 
-## Realisation: Folder Structure
+## Realization: Folder Structure
 ### Original assets
 
 The original asset folder just contains an arbitrary folder structure filled with all the textures and meshes from the original game in original file format (.tga, .3DS).
