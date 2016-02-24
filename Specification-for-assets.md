@@ -22,7 +22,7 @@ The original asset folder just contains an arbitrary folder structure filled wit
 
 The new asset folder is a copy of the original asset folder structure with folders instead of assets. E.g. an original asset my be available at path "original/textures/misc/OLDHUT_PLANKS_01.TGA".
 
-A corresponing new asset folder could be "new/textures/misc/OLDHUT_PLANKS_01.TGA". Note that "OLDHUT_PLANKS_01.TGA" is a folder here, not a file (called "asset folder"). The part of the path that matches the original is the "asset path", which is "textures/misc/OLDHUT_PLANKS_01.TGA" in this case.
+A corresponing new asset folder could be "new/textures/misc/OLDHUT_PLANKS_01.TGA". Note that "OLDHUT_PLANKS_01.TGA" is a folder here, not a file (called "new asset folder"). The part of the path that matches the original is the "asset path", which is "textures/misc/OLDHUT_PLANKS_01.TGA" in this case.
 
 An asset folder has the following structure:
 * preview  
