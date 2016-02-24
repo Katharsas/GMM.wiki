@@ -7,7 +7,7 @@
 - Any files should be linkable and downloadable for any logged in user.
 - Avoid using too much disk space (there are a lot of assets, and they aint small).
 - Automatic import of all assets from the original game, creating a bunch of.
-- Original assets are only read, never written, and stored in a seperate folder than new assets (allowed to be read-only), because there is no reason for them to change.
+- Original assets are only read, never written, and stored in a seperate folder than new assets (allowed to be read-only), because there is no reason for them be changed by the GMM.
 
 Limitations:
 - Assets without a task do not exist. An asset is either an original, an overhauled or a completly new asset and always belongs to an asset task.
