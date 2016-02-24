@@ -3,7 +3,7 @@
 - Creation of a completly new asset is represented as asset tasks too, but with missing original.
 - An asset task allows easy comparison of its original vs. its new asset:
 - Show in-browser previews of every asset, updated as soon as the asset gets updated.
-- Allow storing & sharing any additional arbitrary files for each asset conversion process.
+- Allow storing & sharing any additional arbitrary files for each asset task.
 - Any files should be linkable and downloadable for any logged in user.
 - Avoid using too much disk space (there are a lot of assets, and they aint small).
 - Automatic import of all assets from the original game, creating a bunch of asset tasks.
