@@ -13,7 +13,6 @@ Limitations:
 - Assets without a task do not exist. An asset is either an original, an overhauled or a completly new asset and always belongs to an asset task.
 - Only the newest version of multiple version of a new asset will have an in-browser preview.
 
-<br>
 ## Realization: Folder Structure
 ### Original assets
 
@@ -37,7 +36,6 @@ An asset folder has the following structure:
 * wip  
  Contains everything else the user wants to add to this task, including work-in-progress-files etc. Nothing will be renamed, nothing in this folder will be generated or otherwise used by the programm. It serves as asset-task-attached upload space for anything.  
 
-<br/>
 ## Notes
 ### Previews
 * The original asset previews must be created on task creation (asset import).
