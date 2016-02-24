@@ -1,4 +1,4 @@
-Goals:
+### Goals
 - Every asset conversion "original" to "new" is represented as by a task. For each asset type, a corresponding task type exists. Every such task is called "asset task".
 - An asset task allows easy comparison of its original vs. its new asset.
 - Creation of a completly new asset is represented as asset tasks too, but with missing original.
@@ -6,7 +6,8 @@ Goals:
 - Allow storing & sharing any additional arbitrary files for each asset conversion process.
 - Any files should be linkable and downloadable for any logged in user.
 - Avoid using too much disk space (there are a lot of assets, and they aint small).
-- Automatic import of all assets from the original game, creating a bunch of .
+- Automatic import of all assets from the original game, creating a bunch of.
+- Original assets are only read, never written, and stored in a seperate folder than new assets (allowed to be read-only), because there is no reason for them to change.
 
 Limitations:
 - Assets without a task do not exist. An asset is either an original, an overhauled or a completly new asset and always belongs to an asset task.
