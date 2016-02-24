@@ -45,7 +45,7 @@ The admin can select multiple original assets for import. The GMM will then auto
 
 Changes in either of the directories (e.g. changing an existing asset path) are not synced with each other, so moving around existing folders is probably a bad idea. If an asset path is changed coherently in both directories, the corresponding task should be deleted before and re-imported after the directory change.
 
-For this to work, deleting a task must not delete any of the corresponding new asset files. Instead, on import of an original asset, the user will be asked how to dealt with already existing new asset folders.
+For this to work, deleting a task must not delete any of the corresponding new asset files. Instead, on import of an original asset, the user will be asked how to deal with already existing new asset folders.
 
 ## Notes
 #### Previews
