@@ -1,4 +1,4 @@
-## Goals
+# Goals
 - Every asset conversion "original" to "new" is represented as by a task. For each asset type, a corresponding task type exists. Every such task is called "asset task".
 - An asset task allows easy comparison of its original vs. its new asset.
 - Creation of a completly new asset is represented as asset tasks too, but with missing original.
