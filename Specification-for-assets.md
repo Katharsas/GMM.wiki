@@ -1,11 +1,11 @@
 Goals:
-- Every asset conversion "original -> new" is a task. For each asset type, a corresponding task type exists.
-- The task that corresponds to a pair of assets allows easy comparison of original vs new (and is called "asset task").
-- Completely new assets that aren't linked to an original are represented as conversion tasks without original.
-- In-browser preview of every original and new asset, updating as the assets get updated (near realtime).
+- Every asset conversion "original" to "new" is represented as by a task. For each asset type, a corresponding task type exists. Every such task is called "asset task".
+- An asset task allows easy comparison of its original vs. its new asset.
+- Creation of a completly new asset is represented as asset tasks too, but with missing original.
+- Show in-browser previews of every original and new asset, updated as soon as the asset gets updated.
 - Allow storing & sharing any additional arbitrary files for each asset conversion process (wip data).
-- Any files should be linkable and downloadable for any logged in user (easy access, integration).
-- Small memory footprint (there are lots of assets).
+- Any files should be linkable and downloadable for any logged in user.
+- Avoid using too much disk space (there are a lot of assets, and they aint small).
 - Automatic import of all assets from the original game, creating a bunch of .
 
 Limitations:
