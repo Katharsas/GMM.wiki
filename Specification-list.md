@@ -59,8 +59,6 @@ Additional functionality for 3D model tasks:
 ### Automatic asset import
 See https://github.com/Katharsas/GMM/wiki/Specification-for-assets
 
-Model und texture tasks usually are created via original asset import. Its also possible to create a completely new asset without original. All original asset must lie in a specific file directory (which is specified in the applications settings file). This directory can only be modified by hand (ftp). 
-The application will copy the asset directory structure to another place (for new assets), but not the original assets themselves. It will not sync changes, so original assets which are moved may break things.
 The admin has the following options:
 - When deleting an texture/model task, he can choose to also delete the related directory for new assets.
 - Delete all general OR model OR texture tasks (for fresh setup, with warning!) at once.
