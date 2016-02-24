@@ -25,7 +25,7 @@ __Server-side:__
 __Client-side:__
 * JQuery, jqueryFileTree plugin
 * Greensock (js animation)
-* Three.js (WebGL 3D visualizer)
+* Three.js (WebGL 3D renderer)
 * SASS (CSS extension)
 * Node/NPM + Gulp (for frontend builds)
 * Babel (ES6 to commonjs compiler)
