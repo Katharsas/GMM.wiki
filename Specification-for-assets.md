@@ -60,3 +60,4 @@ For this to work, deleting a task must not delete any of the corresponding new a
 #### Ideas
  * Enforce that an easily readable, expressive name must be thought of and assigned to each asset. The original asset names are extremly abbreviated and thus annoying to work with.
  * A lot of textures are just a blend of multiple other textures. This could be represented as special typ of dependency between texture tasksm which would made it easier to update blend textures on texture changes.
+ * Integrate previews into hompage old-vs.-new slider gallery or into a homepage 3D gallery.
