@@ -42,6 +42,11 @@ An asset folder has the following structure:
 * The original asset previews must be created on task creation (asset import).
 * The new asset previews must be created whenever a new asset is being uploaded or deleted.
 * Both previews may not be existent (original not available if it is a completely new asset).
+
 ### Dependencies
 * Since every asset is identified only by its name ingame, not by its path, multiple assets with the same name cannot be allowed.
 * A 3D model does not specify wether it depends on an original or a new texture. Original 3D models always depend on original textures, whereas new 3D models prefer to depend on new textures, but may depend on an original texture if a new one ist not available.
+
+### Ideas
+ * Enforce that an easily readable, expressive name must be thought of and assigned to each asset. The original asset names are extremly abbreviated and thus annoying to work with.
+ * A lot of textures are just a blend of multiple other textures. This could be represented as special typ of dependency between texture tasksm which would made it easier to update blend textures on texture changes.
