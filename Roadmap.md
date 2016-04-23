@@ -3,7 +3,7 @@ This roadmap is subject to change!
 ### Major Version 1.0
 __Feature stop imposed!__  
 Included features & fixes TODO: 
-- #26, #30, #31, #44, #47, #48, #56, #57, #58, #59, #60, #61, #63
+- #26, #47, #48, #56, #57, #58, #59, #61, #63
 
 Rough feature description:  
 - General tasks
