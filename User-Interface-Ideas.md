@@ -1,3 +1,5 @@
+## Outdated
+
 ### Task list design possibilities:
 - Just one list (current design), make it centered
 - The selected list gets splitted into multiple lists depending on screen width.
