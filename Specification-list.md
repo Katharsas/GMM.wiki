@@ -1,6 +1,7 @@
 Definitions:  
 **original asset** = An original 3D model or texture from the game in usable format (ASC, 3DS, TGA).  
-**new asset** = a file containing the overhauled asset in WIP file format (BLEND, PSD, etc.).
+**new asset** = A new 3D model or texture created to replace original assets or just completly new assets
+wip file = any file that is needed during the creation process of a new asset (BLEND, PSD, etc.).
  
 ### Task/Asset Management
 Multiple task types including "texture", "3D model" and "general" with type specific funtionality.
