@@ -1,3 +1,9 @@
+## Warning
+Some contents of this page are outdated, because of the new SVN Integration for asset versioning feature.
+Changes to this specification can be read about here (german): https://github.com/Katharsas/GMM/blob/master/doc/VCS%20Integration.txt
+
+When the SVN integration is finished, this page will be updated. 
+
 ## Goals
 - Every asset conversion "original" to "new" is represented as by a task. For each asset type, a corresponding task type exists. Every such task is called "asset task".
 - Creation of a completly new asset is represented as asset tasks too, but with missing original.
