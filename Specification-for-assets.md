@@ -1,6 +1,7 @@
 ## Warning
 Some contents of this page are outdated, because of the new SVN Integration for asset versioning feature.
-Changes to this specification can be read about here (german): https://github.com/Katharsas/GMM/blob/master/doc/VCS%20Integration.txt
+Changes to this specification can be read about here (german):  
+https://github.com/Katharsas/GMM/blob/master/doc/VCS%20Integration.txt
 
 When the SVN integration is finished, this page will be updated. 
 
