@@ -24,6 +24,9 @@ https://github.com/Katharsas/GMM/blob/master/doc/VCS%20Integration.txt
 - Original assets are only read, never written, and stored in a seperate folder than new assets (allowed to be read-only), because there is no reason for them be changed by the GMM.
 - New assets can be stored in a VCS which saves the history of change to every asset task. If stored in VCS,
 the GMM must respect and integrate with that VCS (in our case, the currently used VCS is SVN).
+- Texture tasks: Show name, file-size and resolution of texture
+- Model tasks: Show name, file-size and number of vertices/polygons of model
+- Model tasks: Show textures used by UVs of that model
 
 Notes:
 - Assets are always identified by their asset name, not by their path.
