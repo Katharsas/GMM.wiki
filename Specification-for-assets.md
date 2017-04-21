@@ -61,9 +61,9 @@ A path to a folder inside the new asset directory which is linked to a certain t
 - **new asset folder**:  
 A path to a folder inside a *asset type subfolder* which represents a superdirectory for data belonging to a specific asset. This includes the asset itself as well as wip files for those assets. To be able to identify a folder like this as what it is, its name must be the asset name of the asset file whose data it stores. This is important since the asste file itself may not exist, but the folder's asset name must still be identifyable.  
 - **new asset file**:  
-Asset file inside new asset folder with same name asset name.  
+Asset file inside *new asset folder* with same name.  
 - **wip folder**:  
-Folder inside new asset folder which contains all wip files for this asset.  
+Folder inside *new asset folder* which contains all wip files for this asset.  
 
 Example:  
 
@@ -72,15 +72,15 @@ Example:
 | asset type subfolder: | "./asstes/2D" |
 | new asset folder: | "/asstes/2D/misc/items/Erz.tga" (folder!) |
 | new asset file: | "/asstes/2D/misc/items/Erz.tga/Erz.tga" |
-| wip file: | "/asstes/2D/misc/items/Erz.tga/Erz.tga/wip/Erz.psd" |
+| wip file: | "/asstes/2D/misc/items/Erz.tga/wip/Erz.psd" |
   
 
 Noteworthy:  
-* An asset task always belongs to a certain asset name and cannot exist without
+* An asset task always belongs to a certain asset name and cannot exist without.
 * Asset folders will be linked with asset tasks by that name, the path to an asset folder does not matter
 * An asset task may exist even if no assets are linked to it (usually before work on a totally new asset starts or after deletion). As soon as new asset data is added, a new asset folder must be created and will then be used for other files. As soon as a matching asset folder is created through VCS (not GMM), the GMM must use that folder for added data.
 * Multiple new asset folders representing the same asset name are not valid (but be handled gracefully).
-* Same goes for new asset files whose name does not match new asset folder and multiple asset files inside one new asset folder
+* Same goes for new asset files whose name does not match new asset folder and multiple asset files inside one new asset folder.
 
 ### Import
 
