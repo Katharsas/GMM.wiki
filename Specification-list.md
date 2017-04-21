@@ -1,8 +1,3 @@
-Definitions:  
-**original asset** = An original 3D model/texture from the game in game format (ASC, 3DS, TGA).  
-**new asset** = A new 3D model/texture usually created to replace an original asset.  
-**wip file** = any file that is needed during the creation process of a new asset (BLEND, PSD, etc.).  
- 
 ### Task/Asset Management
 Multiple task types including "texture", "3D model" and "general" with type specific funtionality.
 
@@ -25,29 +20,8 @@ Functionality for general tasks:
 - It should be possible to use one title for multiple tasks, but the user should be warned when he tries
 - add comment to any task and remove/edit own comments.
 
-Additional functionality for model and texture tasks:
-- original asset download (original file format)
-- new asset upload (original file format)
-- all new assets can be downloaded or deleted
-- quick operation for deleting all new files apart from the newest (clean)
-- quick operation for downloading newest
-
-Additional information for texture tasks:
-- original texture preview (if exists)
-- new texture preview (if exists)
-- show model tasks which use this texture
-
-Additional information for 3D model tasks:
-- show texture tasks with textures which are used by this model
-- original model preview (if exists)
-- new model preview (if exists)
-- screenshots
-
-Additional functionality for 3D model tasks:
-- link model task to texture tasks
-- notify assigned users on texture status changes
-- specific completion stati which make sense for 3d models (this also means specific filters)
-- screenshot upload/download/removal
+Additional information/functionality for asset tasks:
+See https://github.com/Katharsas/GMM/wiki/Specification-for-assets
 
 ### Notifications
 - If task status changes to DONE, all users get notified (public notification)
