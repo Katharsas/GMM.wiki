@@ -53,13 +53,13 @@ To be able to meet these requirments, some rules must be imposed over the new as
 
 #### Rules for new asset folder structure
   
-**asset type subfolder**:  
+- **asset type subfolder**:  
 A path to a folder inside the new asset folder which is linked to a certain type of assets. The GMM can be restricted to look for assets of a certain type inside this folder, which exists  once per type.  
-**new asset folder**:  
+- **new asset folder**:  
 A path to a folder inside a *asset type subfolder* which represents a superdirectory for data belonging to a specific asset. This includes the asset itself as well as wip files for those assets. To be able to identify a folder like this as what it is, its name must be the asset name of the asset file whose data it stores. This is important since the asste file itself may not exist, but the folder's asset name must still be identifyable.  
-**new asset file**:  
+- **new asset file**:  
 Asset file inside new asset folder with same name asset name.  
-**wip folder**:  
+- **wip folder**:  
 Folder inside new asset folder which contains all wip files for this asset.  
 
 Example:  
