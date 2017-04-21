@@ -20,7 +20,7 @@ Functionality for general tasks:
 - It should be possible to use one title for multiple tasks, but the user should be warned when he tries
 - add comment to any task and remove/edit own comments.
 
-Additional information/functionality for asset tasks:
+Additional information/functionality for asset tasks:  
 See https://github.com/Katharsas/GMM/wiki/Specification-for-assets
 
 ### Notifications
