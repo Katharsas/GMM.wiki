@@ -90,6 +90,7 @@ The admin can select multiple original assets for import. The GMM will then auto
 * A 3D model does not specify wether it depends on an original or a new texture. Original 3D models always depend on original textures, whereas new 3D models prefer to depend on new textures, but may depend on an original texture if a new one ist not available.
 
 ## Ideas
+ * Only show assets in import for which no asset task exists yet to quickly add missing asset tasks.
  * Allowing the user to change/correct the mapping between an asset task and its asset name (which would make it possible to reassign a task to a different asset file or to the same but manually renamed asset file).
  * Allow the user to rename an asset file including the asset task it is linked to.
  * A lot of textures are just a blend of multiple other textures. This could be represented as special typ of dependency between texture tasks which would made it easier to update blend textures on texture changes and to which textures were blended together.
