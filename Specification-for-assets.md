@@ -63,19 +63,25 @@ Asset file inside new asset folder with same name asset name.
 Folder inside new asset folder which contains all wip files for this asset.  
 
 Example:  
-asset type subfolder: "./asstes/2D"  
-new asset folder: "/asstes/2D/misc/items/Erz.tga"  
-new asset file:   "/asstes/2D/misc/items/Erz.tga/Erz.tga"  
-wip file: "/asstes/2D/misc/items/Erz.tga/Erz.tga/wip/Erz.psd"  
 
+| Name | Path |
+| --- | --- |
+| asset type subfolder: | "./asstes/2D" |
+| new asset folder: | "/asstes/2D/misc/items/Erz.tga" (folder!) |
+| new asset file: | "/asstes/2D/misc/items/Erz.tga/Erz.tga" |
+| wip file: | "/asstes/2D/misc/items/Erz.tga/Erz.tga/wip/Erz.psd" |
+  
+
+Noteworthy:  
+* An asset task always belongs to a certain asset name and cannot exist without
+* Asset folders will be linked with asset tasks by that name, the path to an asset folder does not matter
+* An asset task may exist even if no assets are linked to it (usually before work on a totally new asset starts or after deletion). As soon as new asset data is added, a new asset folder must be created and will then be used for other files. As soon as a matching asset folder is created through VCS (not GMM), the GMM must use that folder for added data.
+* Multiple new asset folders representing the same asset name are not valid (but be handled gracefully).
+* Same goes for new asset files whose name does not match new asset folder and multiple asset files inside one new asset folder
 
 ### Import
 
-The admin can select multiple original assets for import. The GMM will then automatically create asset tasks from them, check for conflicts with existing assets and, if no conflicst occur, add them. If 
-
-Changes in either of the directories (e.g. changing an existing asset path) are not synced with each other, so moving around existing folders is probably a bad idea. If an asset path is changed coherently in both directories, the corresponding task should be deleted before and re-imported after the directory change.
-
-For this to work, deleting a task must not delete any of the corresponding new asset files. Instead, on import of an original asset, the user will be asked how to deal with already existing new asset folders.
+The admin can select multiple original assets for import. The GMM will then automatically create asset tasks from them, check for conflicts with existing assets and, if no conflicst occur, add them.  
 
 ## Notes
 * A 3D model does not specify wether it depends on an original or a new texture. Original 3D models always depend on original textures, whereas new 3D models prefer to depend on new textures, but may depend on an original texture if a new one ist not available.
