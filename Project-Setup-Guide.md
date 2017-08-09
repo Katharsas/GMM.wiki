@@ -21,7 +21,7 @@ To clone the repository to your local GitHub client, just open the projects <a h
 <p>
 As this project is an Apache Maven web application written in Java, your IDE should support Maven.
 I recommend using the Eclipse IDE for Java EE Developers, which can be found at
-<a href="https://www.eclipse.org/downloads/">www.eclipse.org/downloads/</a>. It includes maven integration via m2e by default.
+<a href="https://www.eclipse.org/downloads/eclipse-packages/">www.eclipse.org/downloads/eclipse-packages/</a>. It includes maven integration via m2e by default.
 </p>
 <p>
 To import the project into Eclipse, choose:<b>
