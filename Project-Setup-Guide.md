@@ -13,7 +13,6 @@ To clone the repository to your local GitHub client, just open the projects <a h
 
 <img src="https://www.dropbox.com/s/mpy6sohd78xd582/GitHub_Tutorial_2.PNG?dl=1"><br/><br/>
 
-To commit changes, you need a GitHub account. Ask the project owner (me) for getting permission to commit changes.
 </p>
 
 
