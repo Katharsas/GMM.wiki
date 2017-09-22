@@ -69,10 +69,10 @@ Example:
 
 | Name | Path |
 | --- | --- |
-| asset type subfolder: | "./asstes/2D" |
-| new asset folder: | "/asstes/2D/misc/items/Erz.tga" (folder!) |
-| new asset file: | "/asstes/2D/misc/items/Erz.tga/Erz.tga" |
-| wip file: | "/asstes/2D/misc/items/Erz.tga/wip/Erz.psd" |
+| asset type subfolder: | "./assetsroot/2D" |
+| new asset folder: | "/assetsroot/2D/misc/items/Erz.tga" (folder!) |
+| new asset file: | "/assetsroot/2D/misc/items/Erz.tga/Erz.tga" |
+| wip file: | "/assetsroot/2D/misc/items/Erz.tga/wip/Erz.psd" |
   
 
 Noteworthy:  
