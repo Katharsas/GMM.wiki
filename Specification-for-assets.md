@@ -9,7 +9,7 @@ https://github.com/Katharsas/GMM/blob/master/doc/VCS%20Integration.txt
 **asset type** = Asset file type (texture, 3D-model, soundfile, etc.)  
 **asset conversion** = Conversion from original asset to new asset.  
 **asset task** = Any task which can (in addition to what normal tasks can do) hold information or provide operations about an asset conversion.  
-**asset name** = Unique identifying name of an asset as used by the game, case-insensitive.
+**asset name** = Unique identifying name of an asset as used by the game, case-insensitive.  
 **VCS** = Version Control System
 
 ## Goals
