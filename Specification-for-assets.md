@@ -97,3 +97,4 @@ The admin can select multiple original assets for import. The GMM will then auto
  * Enforce that an easily readable, expressive name must be thought of and assigned to each asset. The original asset names are extremly abbreviated and thus annoying to work with.
  * Integrate previews into hompage old-vs.-new slider gallery or into a homepage 3D gallery.
  * Extend the VCS interface so that older version of new assets can be accessed and compare using the GMM.
+ * When user enters asset name during asset creation, provide all found original asset names as autocomplete suggestion.
