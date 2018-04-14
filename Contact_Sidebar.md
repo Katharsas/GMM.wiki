@@ -1,6 +1,7 @@
 #### Navigation
 * **[Home](https://github.com/Katharsas/GMM/wiki)**
 * **[Project Setup Guide](https://github.com/Katharsas/GMM/wiki/Project-Setup-Guide)**
+* **[Project Setup Guide (Legacy)](https://github.com/Katharsas/GMM/wiki/Project-Setup-Guide-Legacy-(version---0.5.4))**
 * **[Roadmap](https://github.com/Katharsas/GMM/wiki/Roadmap)**
 * **[Specification](https://github.com/Katharsas/GMM/wiki/Specification-list)**
 * **[Specification for Assets](https://github.com/Katharsas/GMM/wiki/Specification-for-assets)**
