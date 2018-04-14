@@ -1,3 +1,5 @@
+**This is the legacy guide for all version up to 0.5.3 !**
+
 <br/>
 <h3>1. VCS Setup</h3>
 <p>
@@ -43,9 +45,7 @@ Make sure Eclipse (or if you don't use it, Maven) has access to the internet. To
 </p>
 <p>
 <b>Rightclick</b> on the eclipse project and hit <b>Run As -> Maven Build...</b><br/>
-Type <b>tomcat7:run</b>, hit <b>Apply</b> and <b>Run</b>:<br/>
-
-<img src="https://www.dropbox.com/s/7jhjygw9z3xu5mo/EclipseMaven_Turtorial.PNG?dl=1"><br/><br/>
+Type <b>tomcat7:run</b> into the <b>Goals</b> field, hit <b>Apply</b> and <b>Run</b>.<br/>
 
 You should now see the console logging output from maven and gulp while the project is getting built. When doing this for the first time, this may take several minutes. <br/>
 After the build has successfully completed (which will be indicated in the console very clearly) you should see the logs from the embedded tomcat server starting up and initializing the project servlet. <br/><br/>
