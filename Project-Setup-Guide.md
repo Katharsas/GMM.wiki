@@ -1,4 +1,4 @@
-**This is the legacy guide for all version up to 0.5.3 !**
+**This is the new guide for all version since to 0.5.4 !**
 
 <br/>
 <h3>1. VCS Setup</h3>
@@ -9,46 +9,28 @@ The Project is distributed via Git and hosted by GitHub.<br/>
 <p>
 I recommend using the official GitHub Client for Windows or Mac, which can be found on the GitHub Homepage. Download and install it. You may also need to create a GitHub account during installation.
 
-To clone the repository to your local GitHub client, just open the projects <a href="https://github.com/Katharsas/GMM">URL</a> and drag and drop the URL from your browser into the GitHub client.<br/>
+To clone the repository to your local GitHub client, just open the projects <a href="https://github.com/Katharsas/GMM">URL</a> and drag and drop the URL from your browser into the GitHub client. This will download the project into a folder based on your client configuration.<br/>
 </p>
 
-
-<br/>
-<h3>2. IDE Setup</h3>
+<h3>2. Prerequisites</h3>
 <p>
-As this project is an Apache Maven web application written in Java, your IDE should support Maven.
-I recommend using the Eclipse IDE for Java EE Developers, which can be found at
-<a href="https://www.eclipse.org/downloads/eclipse-packages/">www.eclipse.org/downloads/eclipse-packages/</a>. It includes maven integration via m2e by default.
-</p>
-<p>
-To import the project into Eclipse, choose:<b>
-File -> Import -> Maven -> Existing Maven Projects -> Next</b>
-</p>
-<p>
-Select the folder of your local git project repository that you created in the SCM Setup. If you used the GitHub official client, the path to the project folder can be found in the clients options. Make sure the pom.xml of the project is selected and hit <b>Finish</b>. The project should now appear in your project explorer.
-</p>
-<p>
-If Eclipse treats your project as a Git project, you should also disable this as you already use the GitHub client and don't need the clients functionality twice: <b>Rightclick</b> on the eclipse project and hit <b>Team -> Disconnect</b>
+To run the application you must have Java 9 JDK (or higher) installed, which can be downloaded for example <a href="http://www.oracle.com/technetwork/java/javase/downloads/jdk9-downloads-3848520.html">at Oracle</a>. You will also need to install a recent version of Nodejs and NPM (on windows, the Nodejs installer should come with NPM).
 </p>
 
-<br/>
-<h3>3. Run the project</h3>
+<h3>3. Build</h3>
 <p>
-Make sure Eclipse (or if you don't use it, Maven) has access to the internet. To test that, you can access the Eclipse Marketplace in Eclipse via <b>Help -> Eclipse Marketplace</b>
-</p>
+This project uses <a href="https://gradle.org/">Gradle</a> as a build tool. The project files include the Gradle Wrapper, which allows you to run the build without manually installing Gradle.
+</p>  
 
 > Since Version 0.5.0 an additional step is necessary:  
-> Inside the eclipse project, navigate to `src/main/resources`, open the file `config.properties` and edit it so that `default.user` is set to `true`. This will cause the default user to be created, so you can successfully login (see below).
+> Inside the project folder, navigate to `src/main/resources`, open the file `default.properties` and edit it so that `default.user` is set to `true`. This will cause the default user to be created, so you can successfully login once the server has started.
 
 <p>
-<b>Rightclick</b> on the eclipse project and hit <b>Maven -> Update Project...</b><br/> Make sure Offline is NOT selected, but everything else is selected. Then hit <b>OK</b>.
-</p>
-<p>
-<b>Rightclick</b> on the eclipse project and hit <b>Run As -> Maven Build...</b><br/>
-Type <b>tomcat7:run</b> into the <b>Goals</b> field, hit <b>Apply</b> and <b>Run</b>.<br/>
+Navigate into the project folder and use a shell to execute <b>gradlew gulp_build</b> to build the frontend code and then <b>gradlew tomcatRun</b> to build the backend code, start an embedded Java server and deploy the webapp to the server. On windows, use <b>gradlew.bat</b> instead of gradlew.
+</p>  
 
-You should now see the console logging output from maven and gulp while the project is getting built. When doing this for the first time, this may take several minutes. <br/>
-After the build has successfully completed (which will be indicated in the console very clearly) you should see the logs from the embedded tomcat server starting up and initializing the project servlet. <br/><br/>
+> For both commands you should see the console logging output from gradle and gulp while the project is getting built/run. When doing this for the first time, this may take several minutes.  
+> After the build has successfully completed, you should see the logs from the embedded tomcat server starting up and initializing the project servlet.
 
 Now open your browser and type <b>localhost:8080/GMM</b> in the browsers adress bar.
 You should then see the applications login screen. Use the default user account with name "admin" and password "admin" to login.
