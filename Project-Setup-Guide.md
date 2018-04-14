@@ -5,14 +5,9 @@ The Project is distributed via Git and hosted by GitHub.<br/>
 => GitHub Homepage: <a href="https://github.com/">https://github.com/</a>
 </p>
 <p>
-I recommend using the official GitHub Client for Windows or Mac, which can be found on the GitHub Homepage. Download and install it. You may also need to create a GitHub account during installation. When installed, go to the clients options and set the directory for your local GitHub projects as you like:
+I recommend using the official GitHub Client for Windows or Mac, which can be found on the GitHub Homepage. Download and install it. You may also need to create a GitHub account during installation.
 
-<img src="https://www.dropbox.com/s/yvpec85p6bvvrx0/GitHub_Tutorial.PNG?dl=1"><br/><br/>
-
-To clone the repository to your local GitHub client, just open the projects <a href="https://github.com/Katharsas/GMM">URL</a> and drag and drop the URL from your browser into the GitHub client:<br/>
-
-<img src="https://www.dropbox.com/s/mpy6sohd78xd582/GitHub_Tutorial_2.PNG?dl=1"><br/><br/>
-
+To clone the repository to your local GitHub client, just open the projects <a href="https://github.com/Katharsas/GMM">URL</a> and drag and drop the URL from your browser into the GitHub client.<br/>
 </p>
 
 
