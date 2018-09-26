@@ -22,16 +22,11 @@ To run the application you must have Java 9 JDK (or higher) installed, which can
 This project uses <a href="https://gradle.org/">Gradle</a> as a build tool. The project files include the Gradle Wrapper, which allows you to run the build without manually installing Gradle.
 </p>  
 
-> Since Version 0.5.0 an additional step is necessary:  
-> Inside the project folder, navigate to `src/main/resources`, open the file `default.properties` and edit it so that `default.user` is set to `true`. This will cause the default user to be created, so you can successfully login once the server has started.
+- To be able to login once the application is started, you first need to do a simple configuration change to allow creation of a default user account on startup. Inside the project folder, navigate to `src/main/resources`, open the file `default.properties` and edit it so that `default.user` is set to `true`.
 
+- Then navigate to the project folder and use a shell to execute `gradlew gulp_build` to build the frontend code and after it has finished, `gradlew appRun` to build the backend code, start an embedded Java server and deploy the webapp to the server. On windows, use `gradlew.bat` instead of `gradlew`.
 
-Navigate into the project folder and use a shell to execute `gradlew gulp_build` to build the frontend code and, after it has finished, `gradlew appRun` to build the backend code, start an embedded Java server and deploy the webapp to the server. On windows, use `gradlew.bat` instead of `gradlew`.
- 
+  - For both commands you should see the console logging output from gradle and gulp while the project is getting built/run. When doing this for the first time, this may take several minutes. After the build has successfully completed, you should see the logs from the embedded tomcat server starting up and initializing the project servlet.</p>
 
-> For both commands you should see the console logging output from gradle and gulp while the project is getting built/run. When doing this for the first time, this may take several minutes.  
-> After the build has successfully completed, you should see the logs from the embedded tomcat server starting up and initializing the project servlet.
-
-Now open your browser and type <b>localhost:8080/GMM</b> in the browsers adress bar.
+- Now open your browser and type <b>localhost:8080/GMM</b> in the browsers adress bar.
 You should then see the applications login screen. Use the default user account with name "admin" and password "admin" to login.
-</p>
