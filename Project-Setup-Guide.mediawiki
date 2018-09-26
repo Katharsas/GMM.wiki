@@ -14,7 +14,7 @@ To clone the repository to your local GitHub client, just open the projects <a h
 
 <h3>2. Prerequisites</h3>
 <p>
-To run the application you must have Java 9 JDK (or higher) installed, which can be downloaded for example <a href="http://www.oracle.com/technetwork/java/javase/downloads/jdk9-downloads-3848520.html">at Oracle</a>. You will also need to install a recent version of Nodejs and NPM (on windows, the Nodejs installer should come with NPM).
+To run the application you must have Java 9 JDK (or higher) installed, which can be downloaded for example <a href="http://www.oracle.com/technetwork/java/javase/downloads/jdk9-downloads-3848520.html">at Oracle</a>. You will also need to install a recent version of <a href="https://nodejs.org">NodeJS</a> and NPM (on windows, the Nodejs installer should come with NPM).
 </p>
 
 <h3>3. Build</h3>
