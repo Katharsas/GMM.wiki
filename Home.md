@@ -11,18 +11,17 @@ You can also apply for testing now to get access to our testing server. Contact 
 
   
 This software is developed using...  
-__Server-side:__
+__Server-side (Java):__
 * Gradle (builder, older releases use Maven)
 * Spring MVC (Controller, View, DI),
 * Spring Security (Authentication),
-* JSP & FreeMarker (View),
-* Java 8 (Domain Model, Service, Controller),
+* JSP & FreeMarker (View Templates),
 * XStream (Object to XML serializer for persistence)
 * Reality Interactive's ImageIO TGA library ([GitHub](https://github.com/tmyroadctfig/com.realityinteractive.imageio.tga)) (Targa loading)
 * ImgScalr (Image scaling)
 * Blender (3D model conversion) with Kerrax plugin
 
-__Client-side:__
+__Client-side (Javascript):__
 * JQuery, jqueryFileTree plugin
 * Greensock (js animation)
 * Three.js (WebGL 3D renderer)
