@@ -1,4 +1,4 @@
-**This is the new guide for all version since to 0.5.4 !**
+**This is the new guide for all versions since to 0.5.4 !**
 
 <br/>
 <h3>1. VCS Setup</h3>
