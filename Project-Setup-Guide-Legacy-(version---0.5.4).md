@@ -1,4 +1,4 @@
-**This is the legacy guide for all version up to 0.5.3 !**
+**This is the legacy guide for all versions up to 0.5.3 !**
 
 <br/>
 <h3>1. VCS Setup</h3>
